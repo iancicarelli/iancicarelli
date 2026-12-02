@@ -26,14 +26,14 @@
 ## 📊 Stats
 
 <!-- STATS:START -->
-**15** public repositories · **2** stars · **2** followers
+**16** public repositories · **2** stars · **2** followers
 
 ```text
 TeX            ███████████████            60.8%
 HTML           ████                       16.5%
 Python         ██                          8.1%
 TypeScript     ██                          6.4%
-Vue            █                           3.9%
+Vue            █                           4.0%
 JavaScript                                 1.3%
 ```
 <!-- STATS:END -->
