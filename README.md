@@ -37,5 +37,3 @@ Vue            █                           3.9%
 JavaScript                                 1.3%
 ```
 <!-- STATS:END -->
-
-![iancicarelli's Stats](https://github-readme-stats.vercel.app/api?username=iancicarelli&theme=ayu-mirage&show_icons=true&hide_border=true&count_private=true)
