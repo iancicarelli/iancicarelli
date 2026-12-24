@@ -29,11 +29,11 @@
 **17** public repositories · **2** stars · **2** followers
 
 ```text
-TeX            ███████████████            58.1%
-HTML           ████                       15.9%
-Python         ██                          8.6%
-TypeScript     ██                          6.3%
-Vue            █                           3.8%
+TeX            ██████████████             57.5%
+HTML           ████                       15.8%
+Python         ██                          8.5%
+TypeScript     ██                          6.2%
+Vue            █                           3.5%
 Rust           █                           3.4%
 ```
 <!-- STATS:END -->
