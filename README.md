@@ -21,7 +21,7 @@
 | [Venator](https://github.com/iancicarelli/Venator_class) 🚧 | Self-service customer portal (being rebuilt) | Rust, Leptos, axum, SeaORM |
 | [ChileAid](https://github.com/iancicarelli/ChileAid) | Humanitarian aid platform connecting donors and organizations | Nuxt, FastAPI, PostgreSQL |
 | [EasyCheck](https://github.com/iancicarelli/Easycheck-backend) | QR-based attendance control API for UFRO | NestJS, TypeORM, PostgreSQL |
-| [Playlab](https://github.com/iancicarelli/Playlab-Integrado) ([demo](https://playlab-integrado.onrender.com)) | Camera-controlled minigames | Vue, Phaser, MediaPipe, Spring Boot |
+| [Playlab](https://github.com/iancicarelli/Playlab-Integrado) ([demo](https://https://playlab.testarossa.cl/)) | Camera-controlled minigames | Vue, Phaser, MediaPipe, Spring Boot |
 
 ## 📊 Stats
 
