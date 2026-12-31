@@ -11,7 +11,7 @@
 ## 🛠️ Tech Stack
 
 <!-- STACK:START -->
-`Docker` `PostgreSQL` `Vue` `FastAPI` `Flutter` `Jest` `NestJS` `Tailwind CSS` `TypeORM` `Axum` `Leptos` `MySQL` `Nuxt` `Phaser` `React` `Reflex` `SQLAlchemy` `SeaORM` `Spring Boot`
+`Docker` `PostgreSQL` `Jest` `NestJS` `Vue` `FastAPI` `Flutter` `SQLAlchemy` `Tailwind CSS` `TypeORM` `Axum` `Leptos` `MySQL` `Nuxt` `Phaser` `React` `Reflex` `SeaORM` `Spring Boot`
 <!-- STACK:END -->
 
 ## 🚀 Projects
@@ -29,11 +29,11 @@
 **17** public repositories · **2** stars · **2** followers
 
 ```text
-TeX            ██████████████             57.3%
-HTML           ████                       15.7%
-Python         ██                          8.5%
-TypeScript     ██                          6.2%
-Rust           █                           3.7%
-Vue            █                           3.5%
+TeX            ██████████████             55.3%
+HTML           ████                       15.2%
+TypeScript     ███                        11.0%
+Python         ██                          6.4%
+Rust           █                           3.6%
+Vue            █                           3.4%
 ```
 <!-- STATS:END -->
